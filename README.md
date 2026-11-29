@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,218 · **Forks**: 3,196 · **Open issues**: 1,018 · **Contributors**: 301
+- **Stars**: 18,217 · **Forks**: 3,192 · **Open issues**: 1,018 · **Contributors**: 301
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 522 · **Open PRs**: 178 · **Closed issues**: 825 · **Open issues**: 193 · **Commits**: 4116
+- **Releases**: 48 · **Merged PRs**: 522 · **Open PRs**: 180 · **Closed issues**: 825 · **Open issues**: 193 · **Commits**: 4116
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 157 | 81 | 1 | 2 | 122 |
-| last60d | 2026-09-29 | 0 | 269 | 136 | 3 | 7 | 218 |
-| 90d | 2026-08-30 | 0 | 270 | 139 | 10 | 9 | 276 |
-| last180d | 2026-06-01 | 2 | 271 | 146 | 27 | 15 | 439 |
-| 360d | 2025-12-03 | 9 | 281 | 160 | 45 | 20 | 596 |
-| last720d | 2024-12-08 | 19 | 291 | 172 | 86 | 48 | 1677 |
+| 30d | 2026-10-30 | 0 | 149 | 81 | 1 | 2 | 92 |
+| last60d | 2026-09-30 | 0 | 269 | 137 | 3 | 7 | 207 |
+| 90d | 2026-08-31 | 0 | 270 | 141 | 10 | 9 | 257 |
+| last180d | 2026-06-02 | 1 | 271 | 148 | 27 | 15 | 428 |
+| 360d | 2025-12-04 | 9 | 281 | 162 | 45 | 20 | 592 |
+| last720d | 2024-12-09 | 19 | 291 | 174 | 86 | 48 | 1677 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for abseil-cpp lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:20:41Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:58:41Z._
