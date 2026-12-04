@@ -14,13 +14,13 @@ x install abseil-cpp
 
 ## Code insight
 
-Total: **217,076** lines of code across **950** files in the top 5 languages.
+Total: **217,812** lines of code across **951** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 145,315 | 24,213 | 23,765 | 494 |
-| CHeader | 54,966 | 37,734 | 12,251 | 388 |
-| CMake | 9,802 | 779 | 633 | 29 |
+| Cpp | 145,986 | 24,282 | 23,862 | 495 |
+| CHeader | 55,027 | 37,757 | 12,253 | 388 |
+| CMake | 9,806 | 779 | 633 | 29 |
 | Bitbake | 5,414 | 314 | 579 | 24 |
 | Sh | 796 | 344 | 152 | 15 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `20260817.0` (2026-08-18)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 18,222 · **Forks**: 3,198 · **Open issues**: 1,018 · **Contributors**: 301
+- **Stars**: 18,224 · **Forks**: 3,198 · **Open issues**: 1,018 · **Contributors**: 301
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 532 · **Open PRs**: 183 · **Closed issues**: 825 · **Open issues**: 193 · **Commits**: 4126
+- **Releases**: 48 · **Merged PRs**: 542 · **Open PRs**: 184 · **Closed issues**: 825 · **Open issues**: 193 · **Commits**: 4136
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 147 | 83 | 1 | 1 | 99 |
-| last60d | 2026-10-03 | 0 | 279 | 140 | 3 | 7 | 214 |
-| 90d | 2026-09-03 | 0 | 280 | 144 | 9 | 9 | 264 |
-| last180d | 2026-06-05 | 1 | 281 | 151 | 27 | 15 | 435 |
-| 360d | 2025-12-07 | 9 | 291 | 165 | 45 | 20 | 599 |
-| last720d | 2024-12-12 | 19 | 301 | 177 | 86 | 48 | 1683 |
+| 30d | 2026-11-04 | 0 | 150 | 74 | 1 | 1 | 104 |
+| last60d | 2026-10-05 | 0 | 289 | 140 | 3 | 6 | 219 |
+| 90d | 2026-09-05 | 0 | 290 | 145 | 8 | 9 | 269 |
+| last180d | 2026-06-07 | 1 | 291 | 152 | 27 | 15 | 440 |
+| 360d | 2025-12-09 | 9 | 301 | 166 | 45 | 20 | 604 |
+| last720d | 2024-12-14 | 19 | 311 | 178 | 86 | 48 | 1690 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for abseil-cpp lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:09:06Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:43:31Z._
