@@ -14,11 +14,11 @@ x install abseil-cpp
 
 ## Code insight
 
-Total: **218,239** lines of code across **951** files in the top 5 languages.
+Total: **218,320** lines of code across **951** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 146,395 | 24,394 | 23,898 | 495 |
+| Cpp | 146,476 | 24,394 | 23,904 | 495 |
 | CHeader | 55,046 | 37,773 | 12,261 | 388 |
 | CMake | 9,804 | 779 | 633 | 29 |
 | Bitbake | 5,415 | 314 | 579 | 24 |
@@ -43,33 +43,52 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `20260817.0` (2026-08-18)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 18,224 · **Forks**: 3,201 · **Open issues**: 1,019 · **Contributors**: 301
+- **Stars**: 18,231 · **Forks**: 3,202 · **Open issues**: 1,019 · **Contributors**: 301
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 548 · **Open PRs**: 180 · **Closed issues**: 825 · **Open issues**: 194 · **Commits**: 4142
+- **Releases**: 48 · **Merged PRs**: 549 · **Open PRs**: 181 · **Closed issues**: 825 · **Open issues**: 194 · **Commits**: 4143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 143 | 68 | 0 | 2 | 108 |
-| last60d | 2026-10-06 | 0 | 295 | 136 | 3 | 7 | 223 |
-| 90d | 2026-09-06 | 0 | 296 | 141 | 8 | 10 | 273 |
-| last180d | 2026-06-08 | 1 | 297 | 148 | 27 | 16 | 444 |
-| 360d | 2025-12-10 | 9 | 307 | 162 | 45 | 20 | 608 |
-| last720d | 2024-12-15 | 19 | 317 | 174 | 86 | 49 | 1696 |
+| 30d | 2026-11-06 | 0 | 136 | 70 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 0 | 296 | 137 | 2 | 6 | 0 |
+| 90d | 2026-09-07 | 0 | 297 | 142 | 8 | 10 | 0 |
+| last180d | 2026-06-09 | 1 | 298 | 149 | 26 | 16 | 0 |
+| 360d | 2025-12-11 | 9 | 308 | 163 | 45 | 20 | 0 |
+| last720d | 2024-12-16 | 19 | 318 | 175 | 86 | 49 | 1697 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [abseil-cpp-20260817.0.tar.gz](https://github.com/abseil/abseil-cpp/releases/download/20260817.0/abseil-cpp-20260817.0.tar.gz) | 2.3 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **1187** distros on [repology.org](https://repology.org/project/abseil-cpp). **270** are ✅ on the latest upstream release, **819** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `20260526.0` | ⚠️ outdated |
+| Debian 14 | `20260526.0` | ⚠️ outdated |
+| Debian 13 | `20240722.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `20260107.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `20220623.1` | ⚠️ outdated |
+| Arch | `20260817.0` | ✅ latest |
+| Homebrew | `20260817.0` | ✅ latest |
+| Fedora rawhide | `20260817.0` | ✅ latest |
+| Nix unstable | `20260817.0` | ✅ latest |
+| Void | `20250512.1` | ⚠️ outdated |
+| Alpine edge | `20260817.0` | ✅ latest |
+| openSUSE Tumbleweed | `20260817.0` | ✅ latest |
 
 ## Improve this data
 
@@ -80,4 +99,4 @@ Install metadata for abseil-cpp lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:33:49Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:25:35Z._
